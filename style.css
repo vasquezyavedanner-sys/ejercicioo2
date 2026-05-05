@@ -1,0 +1,24 @@
+/* Tipografía general */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 20px;
+}
+
+/* Títulos */
+h1, h2 {
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+/* ID del título principal */
+#titulo-principal {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Clase reutilizable */
+.dato-curioso {
+    background-color: #facc15;
+    padding: 10px;
+}
